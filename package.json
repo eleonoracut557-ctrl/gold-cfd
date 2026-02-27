@@ -1,0 +1,26 @@
+{
+    "name": "gold-cfd-proxy",
+    "version": "1.0.0",
+    "description": "Gold CFD (XAU/USD) Data Proxy - Stateless passthrough for Dukascopy data",
+    "main": "gold-server.js",
+    "scripts": {
+        "start": "node gold-server.js",
+        "dev": "node gold-server.js"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2",
+        "dukascopy-node": "^1.46.3"
+    },
+    "keywords": [
+        "gold",
+        "xauusd",
+        "cfd",
+        "proxy",
+        "dukascopy"
+    ],
+    "license": "MIT"
+}

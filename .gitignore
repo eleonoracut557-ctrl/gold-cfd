@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Debug files
+debug-data.js
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
